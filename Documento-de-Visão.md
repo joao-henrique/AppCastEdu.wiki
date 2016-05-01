@@ -123,6 +123,14 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <td class="tg-031e">Permitir a criação de foruns para iteração entres os usuários</td>
   </tr>
   <tr>
+    <td class="tg-031e">CAR02</td>
+    <td class="tg-031e">Permitir a criação de foruns para iteração entres os usuários</td>
+  </tr> 
+
+
+
+
+  <tr>
     <td class="tg-031e" rowspan="2">NEC02</td>
     <td class="tg-031e">CAR03<br></td>
     <td class="tg-031e">Permitir que o usuário visualiza novas postagens da sala<br></td>
