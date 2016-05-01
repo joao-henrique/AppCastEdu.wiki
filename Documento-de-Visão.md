@@ -91,7 +91,7 @@ Nessa seção, estão listadas as principais necessidades dos usuários, assim c
 
 Indicador|Necessidade|Soluções propostas
 ---------|-----------|------------------
-NEC01|Tornar o estudo colaborativo|Permitir criar blogs, e conteúdo para o blog
+NEC01|Tornar o estudo colaborativo|Permitir criar salas,ou grupos que possam ter publicados conteúdos
 NEC02|Acompanhar as novidades dos canais|Permitir que outros usuários, que não sejam redatores possam submeter conteúdos ao blog.
 NEC03|Gerenciar os canais de divulgação de conteúdo|Permitir ao proprietário do blog visualizar comentários feitos para o blog. 
 NEC04|Categorizar os conteudos publicados|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
