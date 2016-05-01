@@ -79,10 +79,10 @@ São apresentados, nessa seção, resumos dos usuários finais do sistema. A tab
 			
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
-Dono do blog|Usuário que cria o blog e possui todos os privilégios disponíveis|Criar blog, criar publicação, moderar comentários, adicionar redatores.
-Redator|Usuário que recebe direito de criar publicações no blog|Criar postagem, excluir postagem, editar postagem.
-Leitor do blog|Usuário que acompanha as publicações do blog|Curtir publicação, comentar publicação, denunciar publicação, criar publicação colaborativa.
-Administrador do sistema|Usuário que realiza a moderação de todo o sistema de blog|Moderar blogs, moderar contas.
+Admin da sala|Usuário que cria o blog e possui todos os privilégios disponíveis|Criar blog, criar publicação, moderar comentários, adicionar redatores.
+Colaborador|Usuário que recebe direito de ajudar no gerenciamento das informações da sala|Gerênciar os foruns, Editar conteúdo da sala.
+Usuário|Usuário que acompanha as publicações das salas que participa, onde pode comentar e criar foruns|Registrar em uma sala, criar topicos de discursão,adicionar comentários.
+Visitante|Usuário não cadastrado na sala, esse tipo  de usuário terá acesso somente à algumas informações da sala|Visualizar Sala, Visualizar Tópicos de foruns.
 
 Tabela 4 - Resumo dos usuários.
 
