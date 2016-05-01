@@ -91,14 +91,11 @@ Nessa seção, estão listadas as principais necessidades dos usuários, assim c
 
 Indicador|Necessidade|Soluções propostas
 ---------|-----------|------------------
-NEC01|Divulgar conteúdo|Permitir criar blogs, e conteúdo para o blog
-NEC02|Contribuir na divulgação de conteúdo|Permitir que outros usuários, que não sejam redatores possam submeter conteúdos ao blog.
-NEC03|Saber o que as pessoas pensam à respeito do conteúdo divulgado|Permitir ao proprietário do blog visualizar comentários feitos para o blog. 
-NEC04|Analisar os que as pessoas falam sobre os conteúdos|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
-NEC05|Categorizar os conteúdos publicados|Um sistema que possibilite indicar a categoria de uma postagem no blog
-NEC06|Gerenciar os utilizadores|Um sistema que possibilite o cadastro de novos utilizadores da plataforma, e poder ainda classificar como redatores
-NEC07|Controlar blogs e utilizadores do sistema|Um sistema que permite a um administrador gerenciar blogs e utilizadores.
-
+NEC01|Tornar o estudo colaborativo|Permitir criar blogs, e conteúdo para o blog
+NEC02|Acompanhar as novidades dos canais|Permitir que outros usuários, que não sejam redatores possam submeter conteúdos ao blog.
+NEC03|Gerenciar os canais de divulgação de conteúdo|Permitir ao proprietário do blog visualizar comentários feitos para o blog. 
+NEC04|Categorizar os conteudos publicados|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
+NEC05|Contribuir na divulgação do conteúdo|Um sistema que possibilite indicar a categoria de uma postagem no blog
 
 Tabela 5 - Necessidades identificadas.
 
