@@ -107,6 +107,7 @@ Este produto tem como objetivo ser uma solução open-source, para a publicaçã
 ##5. Recursos do Produto
 Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
 
+
 <table class="tg">
   <tr>
     <th class="tg-031e">Indicador Necessidades</th>
@@ -116,39 +117,64 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   <tr>
     <td class="tg-031e" rowspan="2">NEC01</td>
     <td class="tg-031e">CAR01</td>
-    <td class="tg-031e">Permitir criação de uma sala para compartilhamento</td>
+    <td class="tg-031e">Permitir a criação de um blog</td>
   </tr>
   <tr>
     <td class="tg-031e">CAR02</td>
-    <td class="tg-031e">Permitir a criação de foruns para iteração entres os usuários</td>
+    <td class="tg-031e">Permitir a criação de uma publicação</td>
   </tr>
-  <tr>
-    <td class="tg-031e">CAR02</td>
-    <td class="tg-031e">Permitir a criação de foruns para iteração entres os usuários</td>
-  </tr> 
-
-
-
-
   <tr>
     <td class="tg-031e" rowspan="2">NEC02</td>
     <td class="tg-031e">CAR03<br></td>
-    <td class="tg-031e">Permitir que o usuário visualiza novas postagens da sala<br></td>
+    <td class="tg-031e">Submeter uma publicação de conteúdo em um blog<br></td>
   </tr>
   <tr>
     <td class="tg-031e">CAR04</td>
-    <td class="tg-031e">Permitir a criação de novos comentários para a sala</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">CAR05</td>
-    <td class="tg-031e">Permitir a criação de novos comentários para os foruns de discursões</td>
+    <td class="tg-031e">Analisar proposta de publicação de conteúdo</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC03</td>
     <td class="tg-031e">CAR05</td>
-    <td class="tg-031e">COntribuir na divulgação do conteúdo</td>
+    <td class="tg-031e">Permitir a avaliação das publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR06</td>
+    <td class="tg-031e">Permitir a criação de comentários em publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR07</td>
+    <td class="tg-031e">Permitir a denúncia de conteúdo</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">NEC04</td>
+    <td class="tg-031e">CAR08</td>
+    <td class="tg-031e">Permitir controlar comentários das publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="1">NEC05</td>
+    <td class="tg-031e">CAR09</td>
+    <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="3">NEC06</td>
+    <td class="tg-031e">CAR10</td>
+    <td class="tg-031e">Permitir o cadastro de utilizadores</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR11</td>
+    <td class="tg-031e">Identificar os perfis dos utilizadores</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR12</td>
+    <td class="tg-031e">Convidar redatores</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="1">NEC07</td>
+    <td class="tg-031e">CAR13</td>
+    <td class="tg-031e">Permitir avaliação das denúncias</td>
   </tr>
 </table>
+
 Tabela 6 - Características do sistema
 
 ##6. Requisitos Funcionais
