@@ -116,20 +116,24 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   <tr>
     <td class="tg-031e" rowspan="2">NEC01</td>
     <td class="tg-031e">CAR01</td>
-    <td class="tg-031e">Tornar o estudo colaborativo</td>
+    <td class="tg-031e">Permitir criação de uma sala para compartilhamento</td>
   </tr>
   <tr>
     <td class="tg-031e">CAR02</td>
-    <td class="tg-031e">Acompanhar as novidades dos canais</td>
+    <td class="tg-031e">Permitir a criação de foruns para iteração entres os usuários</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">NEC02</td>
     <td class="tg-031e">CAR03<br></td>
-    <td class="tg-031e">Gerenciar os canais de divulgação de conteúdo<br></td>
+    <td class="tg-031e">Permitir que o usuário visualiza novas postagens da sala<br></td>
   </tr>
   <tr>
     <td class="tg-031e">CAR04</td>
-    <td class="tg-031e">Categorizar os conteudos publicados</td>
+    <td class="tg-031e">Permitir a criação de novos comentários para a sala</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR05</td>
+    <td class="tg-031e">Permitir a criação de novos comentários para os foruns de discursões</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC03</td>
