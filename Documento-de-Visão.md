@@ -1,12 +1,10 @@
-# Documento de Visão
-
-### _AppCastEdu_
+# AppCastEdu
 
 ##1. Introdução
 Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os [requisitos](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#requisito) funcionais do contexto do **AppCastEdu**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário. Apresenta uma visão geral dos requisitos acordados com os 
 
 ##2. Posicionamento
-Essa seção explicita o problema a ser resolvido com o projeto. Contém a descrição do problema.
+Essa seção explicita o problema a ser resolvido com o projeto.
 
 ### 2.1 Descrição de problema
 Para uma descrição mais clara e formal do problema, foi utilizado o [_framework_](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#framework) de descrição de problemas descrito na tabela 1.
@@ -31,12 +29,6 @@ Para uma descrição mais clara e formal do problema, foi utilizado o [_framewor
 </table>
 Tabela 1 - Framework de descrição de problemas
 
-### 2.2 Diagrama de causa-efeito
-O diagrama de causa e efeito (fishbone) é um método para análise de Causas-Raíz. A técnica utiliza meios gráficos para relatar as causas dos problemas [1].
-A figura 1 ilustra o diagrama causa-efeito desenvolvido para o projeto.
-![](https://lh6.googleusercontent.com/s0hnik8sTUSJbx_R0bhzELDmryrTbTOccyebOdc4HLg0gfrQt65N3oUSN-Sw49Cn82JZQr7AdGvEt5Lr_FGcD7RQ4Cb6_zdg2yYq5wsYoWIsKxwAki1pa4QAEXkndVgTv1aKq5Q)
-Figura 1 - Diagrama causa e efeito. Fonte: Autor.
-
 ### 2.3 Sentença de posição do produto
 Essa seção contém um resumo do objetivo do produto e sua importância para os usuários. A tabela 2 apresenta a sentença de posição do produto.
 <table>
@@ -50,7 +42,7 @@ Essa seção contém um resumo do objetivo do produto e sua importância para os
   </tr>
   <tr>
     <td>O (nome do produto)</td>
-    <td>ConTributeBlog</td>
+    <td>AppCastEdu</td>
   </tr>
   <tr>
     <td>Que</td>
@@ -75,9 +67,9 @@ Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvim
 
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
-Gerente de Configuração|Responsável por manter todo o ambiente de desenvolvimento para toda a equipe de desenvolvimento|João Henrique, Karine, Murilo
-Desenvolvedor|Desenvolver e testar componentes de acordo com os padrões adotados para o projeto[3]|João Henrique, Karine, Murilo
-Gerente de projeto|Gerencia a equipe, coordena a interação com o time, coordena a interação com os interesados.| João Henrique, Karine, Murilo
+Gerente de Configuração|Responsável por manter todo o ambiente de desenvolvimento para toda a equipe de desenvolvimento|João Henrique
+Desenvolvedor|Desenvolver e testar componentes de acordo com os padrões adotados para o projeto[3]|João Henrique
+Gerente de projeto|Gerencia a equipe, coordena a interação com o time, coordena a interação com os interesados.| João Henrique
 Revisor|Avalia o produto do projeto, e providência o feedback para o time.|Milene Serrano
 
 Tabela 3 - Resumo dos envolvidos.	
@@ -118,11 +110,6 @@ Este produto tem como objetivo ser uma solução open-source, para a publicaçã
 ##5. Recursos do Produto
 Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
-</style>
 <table class="tg">
   <tr>
     <th class="tg-031e">Indicador Necessidades</th>
@@ -132,61 +119,25 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   <tr>
     <td class="tg-031e" rowspan="2">NEC01</td>
     <td class="tg-031e">CAR01</td>
-    <td class="tg-031e">Permitir a criação de um blog</td>
+    <td class="tg-031e">Tornar o estudo colaborativo</td>
   </tr>
   <tr>
     <td class="tg-031e">CAR02</td>
-    <td class="tg-031e">Permitir a criação de uma publicação</td>
+    <td class="tg-031e">Acompanhar as novidades dos canais</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">NEC02</td>
     <td class="tg-031e">CAR03<br></td>
-    <td class="tg-031e">Submeter uma publicação de conteúdo em um blog<br></td>
+    <td class="tg-031e">Gerenciar os canais de divulgação de conteúdo<br></td>
   </tr>
   <tr>
     <td class="tg-031e">CAR04</td>
-    <td class="tg-031e">Analisar proposta de publicação de conteúdo</td>
+    <td class="tg-031e">Categorizar os conteudos publicados</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC03</td>
     <td class="tg-031e">CAR05</td>
-    <td class="tg-031e">Permitir a avaliação das publicações</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">CAR06</td>
-    <td class="tg-031e">Permitir a criação de comentários em publicações</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">CAR07</td>
-    <td class="tg-031e">Permitir a denúncia de conteúdo</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">NEC04</td>
-    <td class="tg-031e">CAR08</td>
-    <td class="tg-031e">Permitir controlar comentários das publicações</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="1">NEC05</td>
-    <td class="tg-031e">CAR09</td>
-    <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="3">NEC06</td>
-    <td class="tg-031e">CAR10</td>
-    <td class="tg-031e">Permitir o cadastro de utilizadores</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">CAR11</td>
-    <td class="tg-031e">Identificar os perfis dos utilizadores</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">CAR12</td>
-    <td class="tg-031e">Convidar redatores</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="1">NEC07</td>
-    <td class="tg-031e">CAR13</td>
-    <td class="tg-031e">Permitir avaliação das denúncias</td>
+    <td class="tg-031e">COntribuir na divulgação do conteúdo</td>
   </tr>
 </table>
 Tabela 6 - Características do sistema
