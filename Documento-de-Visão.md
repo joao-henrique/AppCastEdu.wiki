@@ -1,7 +1,7 @@
 # AppCastEdu
 
 ##1. Introdução
-Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os [requisitos](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#requisito) funcionais do contexto do **AppCastEdu**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário. Apresenta uma visão geral dos requisitos acordados com os 
+Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os requisitos funcionais do contexto do **AppCastEdu**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário.
 
 ##2. Posicionamento
 Essa seção explicita o problema a ser resolvido com o projeto.
