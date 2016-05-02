@@ -7,24 +7,24 @@ Esse documento tem por objetivo apresentar o problema, as necessidades, as carac
 Essa seção explicita o problema a ser resolvido com o projeto.
 
 ### 2.1 Descrição de problema
-Para uma descrição mais clara e formal do problema, foi utilizado o [_framework_](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#framework) de descrição de problemas descrito na tabela 1.
+Para uma descrição mais clara e formal do problema, foi utilizado o _framework_ de descrição de problemas descrito na tabela 1.
 
 <table>
   <tr>
     <td>O problema:</td>
-    <td>Dificuldade do compartilhamento de conteúdos de modo colaborativo e livre.</td>
+    <td>Falta de grupos de estudo ou compartilhametos de conhecimentos</td>
   </tr>
   <tr>
     <td>Afeta:</td>
-    <td>Usuários da Internet.</td>
+    <td>Pessoas que costumam usar a internet para os estudos</td>
   </tr>
   <tr>
     <td>Cujo impacto é:</td>
-    <td>Informações centralizadas, dificuldade no acesso e na geração de conteúdos específicos.</td>
+    <td>Informações incompletas ou dispersas, falta de conteúdo específico</td>
   </tr>
   <tr>
     <td>Uma solução bem sucedida seria:</td>
-    <td>Um sistema que permite a qualquer pessoa publicar conteúdos.</td>
+    <td>Um sistema que permite criar grupos onde seus usuários pudessem se ajudar</td>
   </tr>
 </table>
 Tabela 1 - Framework de descrição de problemas
