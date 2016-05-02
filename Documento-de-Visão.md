@@ -107,7 +107,11 @@ Este produto tem como objetivo ser uma solução open-source, para a publicaçã
 ##5. Recursos do Produto
 Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
 
-
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
 <table class="tg">
   <tr>
     <th class="tg-031e">Indicador Necessidades</th>
@@ -117,61 +121,55 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   <tr>
     <td class="tg-031e" rowspan="2">NEC01</td>
     <td class="tg-031e">CAR01</td>
-    <td class="tg-031e">Permitir a criação de um blog</td>
+    <td class="tg-031e">Permitir a criação de uma sala para publicações de conteúdo</td>
   </tr>
   <tr>
     <td class="tg-031e">CAR02</td>
-    <td class="tg-031e">Permitir a criação de uma publicação</td>
+    <td class="tg-031e">Permitir a criação de tópicos de dúvidas</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">NEC02</td>
+    <td class="tg-031e" rowspan="3">NEC02</td>
     <td class="tg-031e">CAR03<br></td>
-    <td class="tg-031e">Submeter uma publicação de conteúdo em um blog<br></td>
+    <td class="tg-031e">Permitir que o usuário visualize as informações adicionadas à sala<br></td>
   </tr>
   <tr>
     <td class="tg-031e">CAR04</td>
-    <td class="tg-031e">Analisar proposta de publicação de conteúdo</td>
+    <td class="tg-031e">Permitir a criação de comentários para o tema da sala</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR05</td>
+    <td class="tg-031e">Permitir a criação de comentários para o tópicos de discursão</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC03</td>
-    <td class="tg-031e">CAR05</td>
-    <td class="tg-031e">Permitir a avaliação das publicações</td>
-  </tr>
-  <tr>
     <td class="tg-031e">CAR06</td>
-    <td class="tg-031e">Permitir a criação de comentários em publicações</td>
+    <td class="tg-031e">Permitir que novos usuários se inscrevam na sala</td>
   </tr>
   <tr>
     <td class="tg-031e">CAR07</td>
-    <td class="tg-031e">Permitir a denúncia de conteúdo</td>
+    <td class="tg-031e">Permitir indentificar quais usuaŕios participam da sala</td>
   </tr>
   <tr>
-    <td class="tg-031e">NEC04</td>
-    <td class="tg-031e">CAR08</td>
-    <td class="tg-031e">Permitir controlar comentários das publicações</td>
+    <td class="tg-031e">CAR08 </td>
+    <td class="tg-031e">Permitir convidar colaboradores</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="1">NEC05</td>
+    <td class="tg-031e" rowspan="9">NEC04</td>
     <td class="tg-031e">CAR09</td>
-    <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
+    <td class="tg-031e">Permitir  categorização  dos conteúdos</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">NEC06</td>
     <td class="tg-031e">CAR10</td>
-    <td class="tg-031e">Permitir o cadastro de utilizadores</td>
+    <td class="tg-031e">Permitir exibir salas por categoria</td>
   </tr>
   <tr>
+    <td class="tg-031e" rowspan="2">NEC05</td>
     <td class="tg-031e">CAR11</td>
-    <td class="tg-031e">Identificar os perfis dos utilizadores</td>
+    <td class="tg-031e">Permitir que o usuário participe de toópicos de discursão </td>
   </tr>
   <tr>
     <td class="tg-031e">CAR12</td>
-    <td class="tg-031e">Convidar redatores</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="1">NEC07</td>
-    <td class="tg-031e">CAR13</td>
-    <td class="tg-031e">Permitir avaliação das denúncias</td>
+    <td class="tg-031e">Permitir adicioanr comentário em tópicos de discursão</td>
   </tr>
 </table>
 
