@@ -154,7 +154,7 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <td class="tg-031e">Permitir convidar colaboradores</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="9">NEC04</td>
+    <td class="tg-031e" rowspan="2">NEC04</td>
     <td class="tg-031e">CAR09</td>
     <td class="tg-031e">Permitir  categorização  dos conteúdos</td>
   </tr>
