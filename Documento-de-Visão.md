@@ -63,7 +63,9 @@ Tabela 2 - Sentença de posição do produto.
 Essa seção contém uma descrição do perfil dos envolvidos e usuários do projeto, além de descrever as principais necessidades dos mesmos.
 
 ###3.1 Resumo dos Envolvidos
-Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil
+Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil7
+
+
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
 Gerente de Configuração|Responsável por manter todo o ambiente de desenvolvimento para toda a equipe de desenvolvimento|João Henrique
