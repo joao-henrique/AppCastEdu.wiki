@@ -63,7 +63,7 @@ Tabela 2 - Sentença de posição do produto.
 Essa seção contém uma descrição do perfil dos envolvidos e usuários do projeto, além de descrever as principais necessidades dos mesmos.
 
 ###3.1 Resumo dos Envolvidos
-Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil7
+Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil
 
 
 Nome|Descrição|Responsabilidades
@@ -93,18 +93,17 @@ Nessa seção, estão listadas as principais necessidades dos usuários, assim c
 Indicador|Necessidade|Soluções propostas
 ---------|-----------|------------------
 NEC01|Tornar o estudo colaborativo|Permitir criar salas,ou grupos que possam ter publicados conteúdos
-NEC02|Acompanhar as novidades dos canais|Permitir que outros usuários, que não sejam redatores possam submeter conteúdos ao blog.
-NEC03|Gerenciar os canais de divulgação de conteúdo|Permitir ao proprietário do blog visualizar comentários feitos para o blog. 
-NEC04|Categorizar os conteudos publicados|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
-NEC05|Contribuir na divulgação do conteúdo|Um sistema que possibilite indicar a categoria de uma postagem no blog
+NEC02|Acompanhar as novidades dos canais|Permitir que os usuários se registrem em salas.
+NEC03|Gerenciar os canais de divulgação de conteúdo|Permitir que o admin do sistema gerencie informações sobre sua sala
+NEC04|Categorizar os conteudos publicados|Um sistema que agrupar categorias de informação 
+NEC05|Contribuir na divulgação do conteúdo|Um sistema que possibilite a interação entre os usuários do sistema, de forma que eles se ajudem na distribuição do conteúdo.
 
 Tabela 5 - Necessidades identificadas.
 
 ##4. Visão Geral do Produto
-Nessa seção, encontra-se uma visão de nível superior do produto [2]. Contém a perspectiva do produto.
+Nessa seção, encontra-se uma visão de nível superior do produto. Contém a perspectiva do produto.
 ###4.1 Perspectiva do produto
-Este produto tem como objetivo ser uma solução open-source, para a publicação de conteúdos em formato de blog. Com essa ideia, pretendemos contar com apoio dos leitores do blog para contribuição de conteúdos.
-
+Este produto tem como objetivo ser uma solução open-source.
 ##5. Recursos do Produto
 Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
 
