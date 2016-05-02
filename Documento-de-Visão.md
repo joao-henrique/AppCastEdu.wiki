@@ -63,8 +63,7 @@ Tabela 2 - Sentença de posição do produto.
 Essa seção contém uma descrição do perfil dos envolvidos e usuários do projeto, além de descrever as principais necessidades dos mesmos.
 
 ###3.1 Resumo dos Envolvidos
-Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais [2]. A tabela 3 trás o resumo dos envolvidos com base nos papéis do [Processo Unificado Ágil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#processo-unificado-%C3%81gil)[4].
-
+Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
 Gerente de Configuração|Responsável por manter todo o ambiente de desenvolvimento para toda a equipe de desenvolvimento|João Henrique
@@ -82,7 +81,7 @@ Nome|Descrição|Responsabilidades
 Admin da sala|Usuário que cria o blog e possui todos os privilégios disponíveis|Criar blog, criar publicação, moderar comentários, adicionar redatores.
 Colaborador|Usuário que recebe direito de ajudar no gerenciamento das informações da sala|Gerênciar os foruns, Editar conteúdo da sala.
 Usuário|Usuário que acompanha as publicações das salas que participa, onde pode comentar e criar foruns|Registrar em uma sala, criar topicos de discursão,adicionar comentários.
-Visitante|Usuário não cadastrado na sala, esse tipo  de usuário terá acesso somente à algumas informações da sala|Visualizar Sala, Visualizar Tópicos de foruns.
+Visitante|Usuário não cadastrado na sala, esse tipo  de usuário terá acesso somente à algumas informações da sala|Visualizar Sala, Visualizar Tópicos de discursão.
 
 Tabela 4 - Resumo dos usuários.
 
@@ -335,13 +334,4 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
 Tabela 7 - Requisitos funcionais.
 
 ###7. Outros Requisitos do Produto
-Todos os outros requisitos do produto estão descritos no [Documento de Especificação Suplementar](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-Suplementar).
-
-###8. Referências
-[1] Dhanasekar Dhandapani. **Applying the Fishbone diagram and Pareto principle to Domino**. Disponível em: <http://www.ibm.com/developerworks/lotus/library/fishbone/>. Acesso em: 23/05/15.
-
-[2] **Visão (Projetos pequenos)**. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm>. Acesso em 01/09/2015.
-
-[3] **Papel: Implementador**. Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/workers/wk_implm.htm>. Acesso em: 03/09/2015.
-
-[4] **The Agile Unified Process**. Disponível em: <http://www.ambysoft.com/unifiedprocess/agileUP.html>. Acesso em 03/09/2015.
+Todos os outros requisitos do produto estão descritos no Documento de Especificação Suplementar
