@@ -50,11 +50,11 @@ Essa seção contém um resumo do objetivo do produto e sua importância para os
   </tr>
   <tr>
     <td>Ao contrário de</td>
-    <td><a href="https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#blogger">Blogger</a></td>
+    <td>Moodle</td>
   </tr>
   <tr>
     <td>Nosso produto</td>
-    <td>Fornece código <a href="https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#open-source">open-source</a> e permite colaboração entre os usuários e donos de <a href="https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#blog">blogs</a> do sistema ConTributeBlog, no aspecto de publicação de conteúdos.</td>
+    <td>Fornece código open-source e permite colaboração entre os usuários no aspecto de publicação de conteúdos.</td>
   </tr>
 </table>
 Tabela 2 - Sentença de posição do produto.
