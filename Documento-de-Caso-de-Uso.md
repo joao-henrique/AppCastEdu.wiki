@@ -4,6 +4,9 @@ Esse documento trás um modelo das funções pretendidas no sistema, uma descri�
 ##2 - Caso de Uso
 O diagrama de caso de uso descreve as funcionalidade do sistema do ponto de vista dos usuário. Com base nos casos de uso identificados, foi realizado o seguinte diagrama de caso de uso:
 
+![](https://github.com/joao-henrique/AppCastEdu/blob/master/Imagens%20do%20projeto/Caso%20de%20Uso.png)
+
+
 ##3 - Descrição de Casos de Uso 
 Nessa seção contém uma breve descrição dos casos de uso identificados.
 
@@ -25,4 +28,6 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.9 - Criar Sala**
 
-**3.10 - Excluir Sala** 
+**3.10 - Excluir Sala**
+ 
+**3.11 - Login**
