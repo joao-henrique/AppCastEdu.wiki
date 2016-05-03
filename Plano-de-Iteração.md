@@ -13,6 +13,9 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 ### 2.3 Gráfico de Gantt
 
+![](https://github.com/joao-henrique/AppCastEdu/blob/master/Imagens%20do%20projeto/Itera%C3%A7%C3%B5es/Itera%C3%A7%C3%A3o%2001%20-%20Grafico%20de%20Gantt%20.png)
+
+
 ## 4. Casos de Uso
 
 ## 5. Critérios de Avaliação
