@@ -6,6 +6,7 @@
 * [Especificação Suplementar](https://github.com/joao-henrique/AppCastEdu/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [Plano de Iteração](https://github.com/joao-henrique/AppCastEdu/wiki/Plano-de-Itera%C3%A7%C3%A3o)
 * [Regras de Negócio](https://github.com/joao-henrique/AppCastEdu/wiki/Regra-de-neg%C3%B3cio)
+* [Declaração de Uso e Termos de Uso](https://github.com/joao-henrique/AppCastEdu/wiki/Documento-de-Declara%C3%A7%C3%A3o-de-Direito-Responsabilidade-e-Termos-de-Uso)
 
 **Elaboração**
 
