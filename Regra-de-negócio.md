@@ -21,7 +21,7 @@ Apelido|-|-|Sim|Sim
 Tabela 1. Regra de negócio 01
 
 ###<a name="rn02"></a>2.2 Regra de negócio 02
-Essa regra de negócio é uma declaração de direitos, responsabilidades e termos de uso do Contribute Blog, ela está descrita no [Documento de Declaração de Direitos Responsabilidades e Termos de Uso]
+Essa regra de negócio é uma declaração de direitos, responsabilidades e termos de uso do Contribute Blog, ela está descrita no [Documento de Responsabilidade e Termos de Uso](https://github.com/joao-henrique/AppCastEdu/wiki/Documento-de-Declara%C3%A7%C3%A3o-de-Direito-Responsabilidade-e-Termos-de-Uso)
 
 
 ###<a name="rn03"></a> 2.3 Regra de negócio 03
