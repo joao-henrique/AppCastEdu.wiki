@@ -34,4 +34,5 @@ O AppCastEdu é uma aplicações web, portanto necessita estar posicionado em um
 
 
 ###7. Visão de Implementação(Diagrama de Classe)
+![](https://github.com/joao-henrique/AppCastEdu/blob/master/Imagens%20do%20projeto/Diagrama%20de%20classe.png)
 
