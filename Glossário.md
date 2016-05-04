@@ -14,9 +14,6 @@ Sessão criada dentro de uma sala de compartilhamento destinada a interação do
 Um caso de uso descreve como o sistema e o usuário dele interage.[(3)](http://www.wthreex.com/rup/process/modguide/md_ucmod.htm)
 
 
-###<a name="framework"></a>Framework
-No contexto utilizado (framework de descrição de problema), o significado de framework se refere a uma estrutura de trabalho para descrever problemas. É chamado de framework, pois é um padrão muito utilizado na descrição dos problemas.
-
 ###MySQL
 Sistema de gerenciamento de banco de dados que utiliza a linguagem SQL(Linguagem de Consulta Estruturada).[(7)](https://pt.wikipedia.org/wiki/MySQL)
 
