@@ -8,7 +8,7 @@
 
 **Elaboração**
 
-* [Contrado de Operação e Diagrama de Sequência do Sistema](https://github.com/joao-henrique/AppCastEdu/wiki/Diagrama-de-Sequ%C3%AAcia-do-Sistema)
+* [Contrato de Operação e Diagrama de Sequência do Sistema](https://github.com/joao-henrique/AppCastEdu/wiki/Diagrama-de-Sequ%C3%AAcia-do-Sistema)
 * [Modelo de Domínio]()
 
 **Construção**
