@@ -1,0 +1,46 @@
+**Declaração de Direitos, Responsabilidades e Termos de Uso**
+
+Esta Declaração de Direitos e Responsabilidades representa os termos de uso que regem nosso relacionamento com os usuários e outras pessoas que interagem com o Contribute Blog. Ao usar ou acessar os Serviços do Contribute Blog, você concorda com esta Declaração.
+
+1. **Do cadastro do usuário** 
+  1. A partir do preenchimento de seu cadastro, o AppCastEdu concederá ao Utilizador um “login e senha” pessoal e intransferível que corresponderá à sua identificação.
+  2. O Utilizador é responsável pela proteção da confidencialidade de sua senha pessoal.
+  3. Não serão aceitos e poderão ser cancelados, a qualquer tempo, endereços de correio eletrônico (e-mail) ou logins que contenham expressões ou conjuntos gráfico-denominativos que já tenham sido escolhidos anteriormente por outro Utilizador ou, de outra forma, que sejam injuriosos, coincidentes com marcas, nomes comerciais, rótulos de estabelecimentos, razões sociais de empresas, expressões publicitárias, nomes e pseudônimos de pessoas de relevância pública, famosos ou registrados por terceiros, cujo uso não esteja autorizado ou, ainda, contrários à lei ou às exigências da moral e bons costumes geralmente aceitos, bem como expressões que possam induzir outras pessoas a erro, sendo certo que o Utilizador responderá pelo uso indevido, tanto no âmbito civil quanto criminal, se aplicável.
+  4. O Utilizador declara e reconhece que as informações sobre si fornecidas são verdadeiras, corretas, atuais e completas, responsabilizando-se por essas informações. 
+  5. Caso os dados informados no momento do cadastramento estejam errados ou incompletos, impossibilitando a comprovação e identificação do Utilizador, o AppCastEdu terá o direito de suspender imediatamente a prestação de serviços, sem necessidade de prévio aviso e sem prejuízo de eventuais providências judiciais cabíveis.
+
+2. **Da Privacidade**
+ 1. Como usamos as informações que coletamos:
+   1. Podemos usar o nome que o usuário fornece em seu Perfil do AppCastEdu em todos os serviços que oferecemos.
+    2. Quando o usuário entra em contato com a AppCastEdu, mantemos um registro da comunicação para ajudar a resolver qualquer problema que ele possa estar enfrentando. Podemos usar o endereço de e-mail do usuário para informar a ele sobre nossos serviços, por exemplo, as próximas mudanças ou melhorias.
+
+ 2. Acesso e atualização de suas informações pessoais
+   1. Sempre que o usuário usa nossos serviços, nosso objetivo é oferecer-lhe acesso a suas informações pessoais. Se essas informações estiverem erradas, nos empenhamos em prover maneiras rápidas de atualizá-las ou excluí-las – exceto quando temos de mantê-las para fins comerciais legítimos ou jurídicos. Ao atualizar suas informações pessoais, podemos solicitar o usuário que confirme sua identidade antes de atendermos a solicitação.
+
+ 3. Informações que compartilhamos
+  1. Não compartilhamos informações pessoais com empresas, organizações e indivíduos externos ao AppCastEdu, salvo em uma das seguintes circunstâncias:
+      1. Com sua autorização;
+      2. Para processamento externo;
+      3. Por motivos legais;
+
+1. Segurança das informações
+ 1. Trabalhamos com afinco para proteger AppCastEdu e nossos usuários de acesso não autorizado ou alteração, divulgação ou destruição não autorizada das informações que detemos. Especificamente:
+    1. Criptografamos muitos de nossos serviços usando SSL.
+    2. Restringimos o acesso a informações pessoais por parte de empregados, contratados e representantes da Contribute que necessitam saber essas informações para processá-las para nós, e que estão sujeitos a rigorosas obrigações contratuais de confidencialidade, podendo ser processados ou dispensados se deixarem de cumprir tais obrigações.
+
+1. Compartilhando suas informações e conteúdos
+  1. Você é proprietário de todas as informações e conteúdos que publica no Contribute Blog. Além disso:
+     1. Para conteúdos protegidos por leis de direitos de propriedade intelectual, como fotos e vídeos, você nos concede uma licença global não exclusiva, transferível, sublicenciável, livre de royalties para usar qualquer conteúdo IP publicado por você ou associado ao Contribute Blog. 
+     2. Quando você exclui um conteúdo, ele é removido de maneira similar ao esvaziamento da lixeira do computador. No entanto, entenda que o conteúdo removido pode permanecer em cópias de backup por um período razoável (mas não estará disponível para outros).
+     3. Quando você publica conteúdos ou informações usando a opção Público, você está permitindo que todos, incluindo pessoas fora do Contribute Blog, acessem e usem essas informações e as associem a você. 
+
+1. Proteção dos direitos de outras pessoas
+ 1. Nós respeitamos os direitos de terceiros, e esperamos que você faça o mesmo.
+  2. Você não publicará conteúdo ou praticará qualquer ato no AppCastEdu que infrinja ou viole os direitos de terceiros ou a lei.
+  3. Nós podemos remover qualquer conteúdo ou informação publicada por você no AppCastEdu se julgarmos que isso viola esta declaração ou nossas políticas.
+  4. Se você violar repetidamente os direitos de propriedade intelectual de terceiros, nós desativaremos sua conta quando apropriado.
+  5. Você não usará nossos direitos autorais, marcas comerciais ou quaisquer marcas semelhantes que possam causar confusão, exceto conforme expressamente autorizado pelas nossas Diretrizes de uso de marcas ou com nossa permissão prévia por escrito.
+
+1. Alterações
+ 1. Nossa Política de Privacidade e Termos de Uso pode ser alterada de tempos em tempos. Publicaremos quaisquer alterações da política de privacidade nesta página e, se as alterações forem significativas.
+
