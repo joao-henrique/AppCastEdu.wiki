@@ -111,7 +111,7 @@
 
 **Referências cruzadas:** Listar Salas Admin
 
-**Pré-condições:** 
+**Pré-condições:** O usuário deve está logado
 
 **Pós-condições:** Será  listado todas as salas que o usuário e admin. 
 
@@ -124,3 +124,31 @@
 
 ##Contributor
 ![](https://github.com/joao-henrique/AppCastEdu/blob/master/Imagens%20do%20projeto/Diagrama%20de%20Sequencia%20do%20Sistema%20-%20Contributor.png)
+
+
+##Descrição 
+
+###**Operação:** listRoomContributor(User user)
+
+**Referências cruzadas:** Listar Salas Admin
+
+**Pré-condições:** O usuário deve está logado
+
+**Pós-condições:** Será  listado todas as salas que o usuário é colaborador. 
+
+
+
+
+###**Operação:** removeForumRoom(Forum forum)
+
+**Referências cruzadas:** Excluir Forum
+
+**Pré-condições:** 
+
+*O usuário deve está logado
+
+*O usuário deve selecionar previamente a instância de Forum que deseja remover
+
+**Pós-condições:** Será removido o vinculo do Forum com a Room, e essa instância será deletada. 
+
+
