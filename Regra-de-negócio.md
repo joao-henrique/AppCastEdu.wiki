@@ -14,7 +14,7 @@ Campo|Formato|Valores|Obrigatoriedade|Unicidade
 ID|-|Automático e não editável|Sim|Sim
 Nome|-|-|Sim|Não
 Email|-|-|Sim|Sim
-Gênero|-|Masculino, Feminino|Sim|Não
+Gênero|-|Masculino, Feminino,Outro|Sim|Não
 Senha|-|-|Sim|Não
 
 Tabela 1. Regra de negócio 01
