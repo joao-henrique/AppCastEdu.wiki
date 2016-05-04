@@ -79,6 +79,47 @@
 
 ![](https://github.com/joao-henrique/AppCastEdu/blob/master/Imagens%20do%20projeto/Diagrama%20de%20Sequ%C3%AAncia%20de%20Sistema%20-%20Admin.png)
 
+##Descrição 
+
+###**Operação:** deleteRoom(Room room)
+
+**Referências cruzadas:** Excluir Sala
+
+**Pré-condições:** 
+
+*O usuário deve está logado
+
+*O usuário deve selecionar previamente a instância de Room que deseja remover
+
+**Pós-condições:** Será removido o vinculo da sala com o usuário, e essa instância será deletada. 
+
+
+###**Operação:** addContributor(User user)
+
+**Referências cruzadas:** Adicionar Colaborador
+
+**Pré-condições:** 
+
+*O usuário deve está logado
+
+*O usuário deve selecionar previamente a instância de User que deseja setar como colaborador
+
+**Pós-condições:** Será adicionado um  vinculo da sala com o usuário,dando a esse usuário status de colaborador 
+
+
+###**Operação:** listRoomOwner(User user)
+
+**Referências cruzadas:** Listar Salas Admin
+
+**Pré-condições:** 
+
+**Pós-condições:** Será  listado todas as salas que o usuário e admin. 
+
+
+
+
+
+
 
 
 ##Contributor
