@@ -89,7 +89,7 @@ O sistema não requer nenhuma interface de software personalizada.
 O sistema requer interface de comunicação personalizada, para poder ser consumido pelo aplicativo desenvolvido em Ionic.
         
 ##9. Observações Legais, de Direitos Autorais etc
-Essa seção descreve todos os avisos legais necessários e observações sobre os direitos autorais[1].
+Essa seção descreve todos os avisos legais necessários e observações sobre os direitos autorais.
 
 ###9.1 Publicação de Conteúdo
 Os usuários do sistemas estarão sujeitos à lei de direitos autorais sobre o conteúdo que eles disponibilizarão utilizando o sistema.
@@ -97,7 +97,7 @@ Os usuários do sistemas estarão sujeitos à lei de direitos autorais sobre o c
 ###9.2 Disponibilização de código            
 O sistema AppCastEdu está sobre a licença MIT, segue na íntegra:
       
-The MIT License (MIT) [4]
+The MIT License (MIT) 
 
 Copyright (c) [year] [fullname]
 
