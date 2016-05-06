@@ -80,7 +80,7 @@ São apresentados, nessa seção, resumos dos usuários finais do sistema. A tab
 			
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
-Admin da sala|Usuário que cria o blog e possui todos os privilégios disponíveis|Criar blog, criar publicação, moderar comentários, adicionar redatores.
+Admin da sala|Usuário que cria Sala e possui todos os privilégios disponíveis|Criar Sala, Criar Forum , Adicionar colaboradores.
 Colaborador|Usuário que recebe direito de ajudar no gerenciamento das informações da sala|Gerênciar os foruns, Editar conteúdo da sala.
 Usuário|Usuário que acompanha as publicações das salas que participa, onde pode comentar e criar foruns|Registrar em uma sala, criar topicos de discursão,adicionar comentários.
 Visitante|Usuário não cadastrado na sala, esse tipo  de usuário terá acesso somente à algumas informações da sala|Visualizar Sala, Visualizar Tópicos de discursão.
