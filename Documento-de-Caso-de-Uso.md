@@ -10,7 +10,7 @@ O diagrama de caso de uso descreve as funcionalidade do sistema do ponto de vist
 ##3 - Descrição de Casos de Uso 
 Nessa seção contém uma breve descrição dos casos de uso identificados.
 
-**3.1 - Criar tópico de discursão**
+**3.1 - Criar Forum**
 
 **3.2 - Registrar em uma Sala**
 
@@ -18,16 +18,24 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.4 - Comentar**
 
-**3.5 - Comentar tópico**
+**3.5 - Curtir Categoria**
 
-**3.6 - Comentar sala**
+**3.6 - Comentar Sala de Conteúdo**
 
-**3.7 - Gerenciar Sala**
+**3.7 - Comentar Forum**
 
-**3.8 - Adicionar Colaborador**
+**3.8 - Login**
 
-**3.9 - Criar Sala**
+**3.9 - Manter Usuário**
 
-**3.10 - Excluir Sala**
+**3.10 - Listar Salas Colaborador**
  
-**3.11 - Login**
+**3.11 - Gerenciar Sala**
+
+**3.12 - Excluir Sala**
+
+**3.13 - Adicionar Colaborador**
+
+**3.14 - Criar Sala**
+
+**3.15 - Excluir Sala**
