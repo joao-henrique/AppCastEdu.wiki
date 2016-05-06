@@ -261,4 +261,4 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
 Tabela 7 - Requisitos funcionais.
 
 ###7. Outros Requisitos do Produto
-Todos os outros requisitos do produto estão descritos no Documento de Especificação Suplementar
+Todos os outros requisitos do produto estão descritos no Documento de [Especificação Suplementar](https://github.com/joao-henrique/AppCastEdu/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
