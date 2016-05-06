@@ -11,7 +11,7 @@
 **Elaboração**
 
 * [Contrato de Operação e Diagrama de Sequência do Sistema](https://github.com/joao-henrique/AppCastEdu/wiki/Diagrama-de-Sequ%C3%AAcia-do-Sistema)
-* [Modelo de Domínio]()
+* [Modelo de Domínio](https://github.com/joao-henrique/AppCastEdu/wiki/Modelo-de-Dom%C3%ADnio)
 
 **Construção**
 * [Documento de Arquitetura](https://github.com/joao-henrique/AppCastEdu/wiki/Documento-de-Arquitetura)
