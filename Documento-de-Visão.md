@@ -192,146 +192,72 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
   <tr>
     <td class="tg-031e" rowspan="3">CAR01</td>
     <td class="tg-031e">RF01</td>
-    <td class="tg-031e">O sistema deve permitir a criação de blogs</td>
+    <td class="tg-031e">O sistema deve permitir a criação de Salas</td>
   </tr>
   <tr>
     <td class="tg-031e">RF02</td>
-    <td class="tg-031e">O sistema deve permitir classificar o blog a partir do conteúdo a ser publicado</td>
+    <td class="tg-031e">O sistema deve permitir classificar o uma  a partir do conteúdo que deve ser abordado</td>
   </tr>
   <tr>
     <td class="tg-031e">RF03</td>
-    <td class="tg-031e">O sistema deve permitir a exclusão de um blog já criado</td>
+    <td class="tg-031e">O sistema deve permitir a exclusão de um Sala já criada</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR02</td>
     <td class="tg-031e">RF04</td>
-    <td class="tg-031e">O sistema deve permitir a criação de uma publicação no blog</td>
+    <td class="tg-031e">O sistema deve permitir a criação de Forums no dentro das salas</td>
   </tr>
   <tr>
     <td class="tg-031e">RF05</td>
-    <td class="tg-031e">O sistema deve permitir a alteração de uma publicação no blog</td>
+    <td class="tg-031e">O sistema deve permitir a alteração de um Forum</td>
   </tr>
   <tr>
     <td class="tg-031e">RF06</td>
-    <td class="tg-031e">O sistema deve permitir a exclusão de uma publicação no blog</td>
+    <td class="tg-031e">O sistema deve permitir a remoção de um  Forum</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR03</td>
     <td class="tg-031e">RF07</td>
-    <td class="tg-031e">O sistema deve permitir que um leitor do blog submeta uma publicação colaborativa</td>
+    <td class="tg-031e">O sistema deve permitir que um usuario liste as categorias disponiveis</td>
   </tr>
     <td class="tg-031e">RF08</td>
-    <td class="tg-031e">O sistema deve permitir que um utilizador do blog visualize um blog e suas publicações já aceitas</td>
+    <td class="tg-031e">O sistema deve permitir que seja feita uma busca por categoria</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">CAR04</td>
+    <td class="tg-031e" rowspan="2">CAR04</td>
     <td class="tg-031e">RF09</td>
-    <td class="tg-031e">O sistema deve permitir ao dono do blog que aceite uma publicação colaborativa</td>
+    <td class="tg-031e">O sistema deve permitir o admin adicionar colaboradores para as salas</td>
   </tr>
   <tr>
     <td class="tg-031e">RF10</td>
-    <td class="tg-031e">O sistema deve permitir ao dono do blog que recuse uma publicação colaborativa</td>
+    <td class="tg-031e">O sistema deve permitir o registro de novos usuários para acesso à Sala</td>
   </tr>
   <tr>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">CAR05</td>
+    <td class="tg-031e" rowspan="6">CAR05</td>
     <td class="tg-031e">RF11</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog marcar como "gostei" uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao usuário marcar como gostei uma categoria</td>
   </tr>
   <tr>
     <td class="tg-031e">RF12</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog marcar como "não gostei" uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao usuário logar no sistema</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">CAR06</td>
     <td class="tg-031e">RF13</td>
-    <td class="tg-031e">O sistema deve permitir ao utilizador do blog criar um comentário em uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao usuário comentar um forum</td>
   </tr>
   <tr>
     <td class="tg-031e">RF14</td>
-    <td class="tg-031e">O sistema deve permitir ao utilizador do blog excluir seu comentário em uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao usuário excluir seu comentário de um forum</td>
   </tr>
   <tr>
     <td class="tg-031e">RF15</td>
-    <td class="tg-031e">O sistema deve permitir ao utilizador do blog visualizar comentários em uma publicação</td>
+    <td class="tg-031e">O Sistema deve permitir que o usuário comentar uma Sala</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">CAR07</td>
     <td class="tg-031e">RF16</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog denunciar um blog por meio de um formulário</td>
+    <td class="tg-031e">O sistema deve permitir ao usuario excluir o comentario da Sala</td>
   </tr>
-  <tr>
-    <td class="tg-031e">RF17</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog denunciar uma publicação de um blog por meio de um formulário</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">CAR08</td>
-    <td class="tg-031e">RF18</td>
-    <td class="tg-031e">O sistema deve permitir ao dono do blog ter uma visualização geral de todos os comentários</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF19</td>
-    <td class="tg-031e">O sistema deve permitir o dono do blog excluir um comentário</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">CAR09</td>
-    <td class="tg-031e">RF20</td>
-    <td class="tg-031e">O sistema deve permitir a um autor categorizar sua publicação</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF21</td>
-    <td class="tg-031e">O sistema deve permitir a um autor alterar a categoria de sua publicação</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="3">CAR10</td>
-    <td class="tg-031e">RF22</td>
-    <td class="tg-031e">O sistema deve permitir a criação de um perfil de utilizador</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF23</td>
-    <td class="tg-031e">O sistema deve permitir ao utilizador alterar dados do seu perfil</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF24</td>
-    <td class="tg-031e">O sistema deve permitir ao utilizador excluir seu perfil</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">CAR11</td>
-    <td class="tg-031e">RF25</td>
-    <td class="tg-031e">O sistema deve permitir a um utilizador se identificar no site</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF26</td>
-    <td class="tg-031e">O sistema deve restringir as ações de um utilizador de acordo com seu tipo</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="3">CAR12</td>
-    <td class="tg-031e">RF27</td>
-    <td class="tg-031e">O sistema deve permitir ao dono do blog convidar novos redatores para o blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF28</td>
-    <td class="tg-031e">O sistema deve permitir ao convidado aceitar ou recusar convite de redator</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF29</td>
-    <td class="tg-031e">O sistema deve permitir ao redator realizar publicações sem necessidade de aprovação</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="3">CAR13</td>
-    <td class="tg-031e">RF30</td>
-    <td class="tg-031e">O sistema deve permitir ao administrador do sistema visualizar denúncias</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF31</td>
-    <td class="tg-031e">O sistema deve permitir excluir o blog denunciado</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF32</td>
-    <td class="tg-031e">O sistema deve permitir excluir a denúncia do blog</td>
-  </tr>
-</table>
+  </table>
 Tabela 7 - Requisitos funcionais.
 
 ###7. Outros Requisitos do Produto
